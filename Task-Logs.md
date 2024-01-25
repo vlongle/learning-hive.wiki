@@ -6,6 +6,6 @@ __Tasks__
 Now, adopt the simplest setting that uses global labels, and contrastive learning (?)
 
 __New Tasks__
-- Sanity check `Recv` and `Sender` data sharing.
+- Sanity check `Recv` and `Sender` data sharing
 - Run large-scale sanity check experiments for module sharing using task similarity.
 - Revisit contrastive learning for CIFAR-100.
